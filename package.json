@@ -1,0 +1,13 @@
+{
+  "name": "sobafor",
+  "version": "1.0.0",
+  "description": "SOBAFOR SA - BTP, Forages et Infrastructures à Niamey",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "private": true
+}
