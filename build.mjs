@@ -932,6 +932,8 @@ for (const [fichier, contenu] of produits) {
   }
   for (const cible of cibles) {
     if (/^(https?:|mailto:|tel:|#|data:)/.test(cible)) continue;
+    // Skip Vercel runtime paths (analytics, speed insights, etc.)
+    if (/^\/_vercel\//.test(cible) || /\/_vercel\//.test(cible)) continue;
     const chemin = decodeURI(cible.split(/[?#]/)[0]);
     if (!existsSync(join(RACINE, dirname(fichier), chemin))) erreurs.push(`${fichier} : lien casse vers ${cible}`);
   }
